@@ -7,3 +7,4 @@ Ideas for review
 | Sigma 18-35   |
 | Lowlight Photography | 
 | First camera body to purchase| 
+| Why you should start being a photog? |
