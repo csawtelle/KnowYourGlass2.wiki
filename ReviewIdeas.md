@@ -11,3 +11,6 @@ Ideas for review
 | Why you should start being a photog? |
 | chris' favorite shoot subject | 
 | gerry favorite shoot subject |
+| gopro vs legit camera |
+| cell phone telephone camera vs legit camera | 
+ 
