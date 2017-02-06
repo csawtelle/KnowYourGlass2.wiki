@@ -8,3 +8,5 @@ Ideas for review
 | Lowlight Photography | 
 | First camera body to purchase| 
 | Why you should start being a photog? |
+| chris' favorite shoot subject | 
+| gerry favorite shoot subject |
