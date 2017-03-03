@@ -1,8 +1,7 @@
-Review
 
-Camera Body
-Camera Lens
-Camera Accessories
-Lens Filters
-Flash
-Flash Alternatives
+We really just need to review anything and everything we can.
+
+*Body
+*Lens
+*Lens Filter
+*Tripod
