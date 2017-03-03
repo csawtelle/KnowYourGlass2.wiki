@@ -56,3 +56,19 @@
 * wide ?
 * stars / light trails
 
+### Favorite Subject to shoot
+* Whats my favorite subject?
+* Gerry?
+
+### First Camera Body to buy / Lens to buy
+* What do you like to shoot
+* Most cost-effective
+* Most versatile
+
+### What is great about being a photographer
+* Why do you want to do any of this?
+
+### Non-DSLR vs DSLR
+* GoPro vs DSLR
+* Iphone vs DSLR
+* Samsung vs DSLR
