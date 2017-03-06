@@ -52,7 +52,7 @@
 * At least always have a UV filter, protect from scratches (dangers include breaking and scratching lens still)
 * Sometimes dont have a UV filter though, UV filter can cause lens flair
 * ND filters
-* How to use a polarizing filter (shoot & spin for color and contrast)
+* How to use a polarizing filter (shoot & spin for color and contrast) & remove reflection
 
 ### Long Exposure (Night)
 * low f stop lens
