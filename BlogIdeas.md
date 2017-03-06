@@ -49,7 +49,10 @@
 * thin/fat with lens distortion
 
 ### Long Exposure (Day)
+* At least always have a UV filter, protect from scratches (dangers include breaking and scratching lens still)
+* Sometimes dont have a UV filter though, UV filter can cause lens flair
 * ND filters
+* How to use a polarizing filter (shoot & spin for color and contrast)
 
 ### Long Exposure (Night)
 * low f stop lens
