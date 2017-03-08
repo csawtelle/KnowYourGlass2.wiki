@@ -75,3 +75,7 @@
 * GoPro vs DSLR
 * Iphone vs DSLR
 * Samsung vs DSLR
+
+### Live View vs View Finder
+
+### VR vs Apeture
