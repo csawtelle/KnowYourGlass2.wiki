@@ -1,3 +1,5 @@
+(Sidebar will have stats for nerds)
+
 # Title
 ## Lens catagory information
 
