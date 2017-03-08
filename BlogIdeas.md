@@ -79,3 +79,5 @@
 ### Live View vs View Finder
 
 ### VR vs Apeture
+
+### Distortion 18mm vs 200mm
