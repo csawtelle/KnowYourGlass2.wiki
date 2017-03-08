@@ -14,4 +14,7 @@
 * If it is NOT best in class, why would you want this lens anyway? Maybe it does ONE THING REALLY REALLY WELL?
 * Price / Performance ratio - Good ? Great ? Bad ? Too expensive ? 
 
+### What could be better about this lens?
+* Any other lenses that are pretty good, maybe have "this better feature" 
+
 ### Beautiful picture with a few summary notes
