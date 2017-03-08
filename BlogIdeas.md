@@ -1,3 +1,8 @@
+### When to not rely on autofocus
+* Manual focus opportunities
+* Cool things you can do with manual focus
+* How to use autofocus in a more manual way (autofocus target)
+
 ### How to use light stands / 3 point lighting
 * Where to position 3 point lighting
 * When you need 3 point lighting
