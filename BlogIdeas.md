@@ -81,3 +81,9 @@
 ### VR vs Apeture
 
 ### Distortion 18mm vs 200mm
+
+### How to take good timelapses
+* required equipment
+* Pulse?
+* timers
+* remotes
