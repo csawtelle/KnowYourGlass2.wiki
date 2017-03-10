@@ -1,7 +1,7 @@
 (Sidebar will have stats for nerds)
 
 # Title
-## Lens catagory information
+## Lens category information
 
 ### Introduction (Why I like this lens)
 
