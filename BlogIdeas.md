@@ -92,3 +92,6 @@
 * Pulse?
 * timers
 * remotes
+
+### Lens hood
+* yes or no?
