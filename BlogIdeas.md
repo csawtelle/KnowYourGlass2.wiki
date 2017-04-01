@@ -1,3 +1,5 @@
+### Lightroom vs Photoshop
+
 ### When to not rely on autofocus
 * Manual focus opportunities
 * Cool things you can do with manual focus
