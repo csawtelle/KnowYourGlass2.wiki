@@ -99,3 +99,5 @@
 * yes or no?
 
 ### Take better food pics
+
+### JPEG Vs RAW
